@@ -1,0 +1,2649 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "source": "SYNTHETIC; seeded demonstration only"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "synthetic-mainshock",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          0,
+          10
+        ]
+      },
+      "properties": {
+        "time": 1577836800000,
+        "mag": 6.0,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0000",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.037,
+          0.046,
+          10.15
+        ]
+      },
+      "properties": {
+        "time": 1577846025961,
+        "mag": 2.8,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0001",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.272,
+          -0.04,
+          16.21
+        ]
+      },
+      "properties": {
+        "time": 1577846346427,
+        "mag": 3.3,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0002",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.325,
+          -0.169,
+          9.73
+        ]
+      },
+      "properties": {
+        "time": 1577846560078,
+        "mag": 2.9,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0003",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.294,
+          -0.34,
+          12.22
+        ]
+      },
+      "properties": {
+        "time": 1577846673303,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0004",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.064,
+          0.369,
+          19.92
+        ]
+      },
+      "properties": {
+        "time": 1577846769145,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0005",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.135,
+          -0.093,
+          18.38
+        ]
+      },
+      "properties": {
+        "time": 1577847701831,
+        "mag": 3.2,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0006",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.259,
+          -0.204,
+          11.17
+        ]
+      },
+      "properties": {
+        "time": 1577848050928,
+        "mag": 2.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0007",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.368,
+          0.185,
+          17.43
+        ]
+      },
+      "properties": {
+        "time": 1577848758562,
+        "mag": 2.9,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0008",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.121,
+          0.296,
+          13.36
+        ]
+      },
+      "properties": {
+        "time": 1577849243996,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0009",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.321,
+          -0.35,
+          10.84
+        ]
+      },
+      "properties": {
+        "time": 1577850450233,
+        "mag": 3.1,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0010",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.187,
+          0.253,
+          18.72
+        ]
+      },
+      "properties": {
+        "time": 1577851074526,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0011",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.32,
+          -0.249,
+          6.95
+        ]
+      },
+      "properties": {
+        "time": 1577851143873,
+        "mag": 2.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0012",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.095,
+          0.383,
+          4.3
+        ]
+      },
+      "properties": {
+        "time": 1577852414495,
+        "mag": 3.1,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0013",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.294,
+          0.279,
+          10.1
+        ]
+      },
+      "properties": {
+        "time": 1577852749170,
+        "mag": 2.8,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0014",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.066,
+          0.298,
+          4.24
+        ]
+      },
+      "properties": {
+        "time": 1577853011972,
+        "mag": 2.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0015",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.322,
+          -0.064,
+          5.54
+        ]
+      },
+      "properties": {
+        "time": 1577853259168,
+        "mag": 2.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0016",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.358,
+          -0.059,
+          7.13
+        ]
+      },
+      "properties": {
+        "time": 1577855167232,
+        "mag": 3.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0017",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.194,
+          0.217,
+          15.8
+        ]
+      },
+      "properties": {
+        "time": 1577855493576,
+        "mag": 2.5,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0018",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.117,
+          -0.17,
+          13.2
+        ]
+      },
+      "properties": {
+        "time": 1577858141283,
+        "mag": 3.0,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0019",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.024,
+          0.012,
+          10.22
+        ]
+      },
+      "properties": {
+        "time": 1577862945825,
+        "mag": 3.2,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0020",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.365,
+          -0.181,
+          19.36
+        ]
+      },
+      "properties": {
+        "time": 1577863212771,
+        "mag": 3.3,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0021",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.077,
+          -0.197,
+          14.95
+        ]
+      },
+      "properties": {
+        "time": 1577863238909,
+        "mag": 3.2,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0022",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.073,
+          0.395,
+          19.7
+        ]
+      },
+      "properties": {
+        "time": 1577863455585,
+        "mag": 2.8,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0023",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.015,
+          -0.267,
+          5.2
+        ]
+      },
+      "properties": {
+        "time": 1577864541546,
+        "mag": 3.0,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0024",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.196,
+          0.145,
+          8.87
+        ]
+      },
+      "properties": {
+        "time": 1577864702663,
+        "mag": 3.2,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0025",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.147,
+          -0.263,
+          5.13
+        ]
+      },
+      "properties": {
+        "time": 1577865207511,
+        "mag": 2.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.081,
+          -0.112,
+          16.63
+        ]
+      },
+      "properties": {
+        "time": 1577866679811,
+        "mag": 4.9,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0027",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.235,
+          -0.214,
+          15.63
+        ]
+      },
+      "properties": {
+        "time": 1577866698094,
+        "mag": 2.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0028",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.313,
+          -0.094,
+          17.55
+        ]
+      },
+      "properties": {
+        "time": 1577867258788,
+        "mag": 3.1,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0029",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.054,
+          -0.347,
+          6.48
+        ]
+      },
+      "properties": {
+        "time": 1577867602366,
+        "mag": 2.8,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0030",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.391,
+          0.016,
+          14.61
+        ]
+      },
+      "properties": {
+        "time": 1577867773014,
+        "mag": 3.8,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0031",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.356,
+          0.103,
+          15.66
+        ]
+      },
+      "properties": {
+        "time": 1577868324064,
+        "mag": 2.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0032",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.208,
+          0.158,
+          11.53
+        ]
+      },
+      "properties": {
+        "time": 1577868895318,
+        "mag": 3.3,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0033",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.261,
+          0.173,
+          7.01
+        ]
+      },
+      "properties": {
+        "time": 1577869734514,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0034",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.096,
+          -0.057,
+          11.08
+        ]
+      },
+      "properties": {
+        "time": 1577870629554,
+        "mag": 2.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0035",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.381,
+          -0.322,
+          16.75
+        ]
+      },
+      "properties": {
+        "time": 1577871887498,
+        "mag": 2.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0036",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.034,
+          -0.159,
+          17.48
+        ]
+      },
+      "properties": {
+        "time": 1577874272334,
+        "mag": 3.1,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0037",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.202,
+          0.302,
+          14.21
+        ]
+      },
+      "properties": {
+        "time": 1577874628694,
+        "mag": 3.1,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0038",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.365,
+          -0.108,
+          6.35
+        ]
+      },
+      "properties": {
+        "time": 1577875352141,
+        "mag": 2.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0039",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.203,
+          -0.029,
+          12.81
+        ]
+      },
+      "properties": {
+        "time": 1577876127131,
+        "mag": 3.9,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0040",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.005,
+          -0.332,
+          14.25
+        ]
+      },
+      "properties": {
+        "time": 1577876239825,
+        "mag": 2.8,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0041",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.266,
+          -0.112,
+          10.4
+        ]
+      },
+      "properties": {
+        "time": 1577881009781,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0042",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.174,
+          -0.154,
+          6.35
+        ]
+      },
+      "properties": {
+        "time": 1577881653985,
+        "mag": 2.5,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0043",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.359,
+          -0.007,
+          9.45
+        ]
+      },
+      "properties": {
+        "time": 1577883193250,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0044",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.123,
+          0.109,
+          5.9
+        ]
+      },
+      "properties": {
+        "time": 1577883380830,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0045",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.125,
+          -0.106,
+          6.58
+        ]
+      },
+      "properties": {
+        "time": 1577883600243,
+        "mag": 2.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0046",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.182,
+          -0.208,
+          4.54
+        ]
+      },
+      "properties": {
+        "time": 1577886084289,
+        "mag": 2.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0047",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.297,
+          -0.4,
+          4.4
+        ]
+      },
+      "properties": {
+        "time": 1577892683914,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0048",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.036,
+          -0.138,
+          15.43
+        ]
+      },
+      "properties": {
+        "time": 1577895757073,
+        "mag": 2.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0049",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.124,
+          -0.015,
+          17.76
+        ]
+      },
+      "properties": {
+        "time": 1577900317440,
+        "mag": 3.1,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0050",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.296,
+          -0.087,
+          17.94
+        ]
+      },
+      "properties": {
+        "time": 1577900388037,
+        "mag": 4.4,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0051",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.078,
+          0.175,
+          8.44
+        ]
+      },
+      "properties": {
+        "time": 1577900686432,
+        "mag": 3.0,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0052",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.332,
+          -0.316,
+          16.57
+        ]
+      },
+      "properties": {
+        "time": 1577900689691,
+        "mag": 3.3,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0053",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.223,
+          0.33,
+          16.03
+        ]
+      },
+      "properties": {
+        "time": 1577901148201,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0054",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.175,
+          0.007,
+          7.79
+        ]
+      },
+      "properties": {
+        "time": 1577901640227,
+        "mag": 3.0,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0055",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.394,
+          -0.371,
+          12.59
+        ]
+      },
+      "properties": {
+        "time": 1577903070957,
+        "mag": 3.3,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0056",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.372,
+          -0.083,
+          11.16
+        ]
+      },
+      "properties": {
+        "time": 1577904710401,
+        "mag": 3.3,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0057",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.356,
+          -0.229,
+          19.53
+        ]
+      },
+      "properties": {
+        "time": 1577908048241,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0058",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.392,
+          0.081,
+          4.56
+        ]
+      },
+      "properties": {
+        "time": 1577911976375,
+        "mag": 3.1,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0059",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.308,
+          0.033,
+          17.3
+        ]
+      },
+      "properties": {
+        "time": 1577912136860,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0060",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.135,
+          -0.059,
+          11.17
+        ]
+      },
+      "properties": {
+        "time": 1577912258985,
+        "mag": 2.5,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0061",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.192,
+          0.23,
+          17.34
+        ]
+      },
+      "properties": {
+        "time": 1577917880436,
+        "mag": 2.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0062",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.331,
+          0.037,
+          17.41
+        ]
+      },
+      "properties": {
+        "time": 1577919762213,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0063",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.35,
+          -0.134,
+          8.24
+        ]
+      },
+      "properties": {
+        "time": 1577924801024,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0064",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.12,
+          -0.384,
+          16.95
+        ]
+      },
+      "properties": {
+        "time": 1577927058185,
+        "mag": 2.5,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0065",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.244,
+          0.211,
+          15.13
+        ]
+      },
+      "properties": {
+        "time": 1577928336188,
+        "mag": 3.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0066",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.042,
+          0.074,
+          4.41
+        ]
+      },
+      "properties": {
+        "time": 1577928822442,
+        "mag": 3.2,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0067",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.382,
+          -0.359,
+          10.23
+        ]
+      },
+      "properties": {
+        "time": 1577929249227,
+        "mag": 2.8,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0068",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.016,
+          0.323,
+          12.95
+        ]
+      },
+      "properties": {
+        "time": 1577929369287,
+        "mag": 3.5,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0069",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.359,
+          -0.101,
+          17.69
+        ]
+      },
+      "properties": {
+        "time": 1577930356699,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0070",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.384,
+          0.074,
+          15.96
+        ]
+      },
+      "properties": {
+        "time": 1577933798484,
+        "mag": 3.0,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0071",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.149,
+          -0.382,
+          7.87
+        ]
+      },
+      "properties": {
+        "time": 1577940131289,
+        "mag": 2.5,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0072",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.189,
+          -0.177,
+          14.31
+        ]
+      },
+      "properties": {
+        "time": 1577941797626,
+        "mag": 3.1,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0073",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.324,
+          -0.275,
+          13.8
+        ]
+      },
+      "properties": {
+        "time": 1577946858875,
+        "mag": 4.2,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0074",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.246,
+          0.11,
+          4.24
+        ]
+      },
+      "properties": {
+        "time": 1577947083156,
+        "mag": 3.1,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0075",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.28,
+          -0.105,
+          13.87
+        ]
+      },
+      "properties": {
+        "time": 1577955839540,
+        "mag": 2.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0076",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.036,
+          -0.014,
+          12.0
+        ]
+      },
+      "properties": {
+        "time": 1577956004647,
+        "mag": 3.8,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0077",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.125,
+          0.166,
+          14.34
+        ]
+      },
+      "properties": {
+        "time": 1577957129492,
+        "mag": 2.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0078",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.216,
+          -0.345,
+          5.59
+        ]
+      },
+      "properties": {
+        "time": 1577962919372,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0079",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.058,
+          -0.138,
+          19.53
+        ]
+      },
+      "properties": {
+        "time": 1577963264773,
+        "mag": 2.8,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0080",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.036,
+          0.104,
+          8.41
+        ]
+      },
+      "properties": {
+        "time": 1577967639268,
+        "mag": 3.1,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0081",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.202,
+          -0.183,
+          13.64
+        ]
+      },
+      "properties": {
+        "time": 1577972410221,
+        "mag": 3.0,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0082",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.107,
+          -0.39,
+          10.42
+        ]
+      },
+      "properties": {
+        "time": 1577985793127,
+        "mag": 2.8,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0083",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.058,
+          -0.095,
+          13.19
+        ]
+      },
+      "properties": {
+        "time": 1577993546677,
+        "mag": 2.5,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0084",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.19,
+          -0.093,
+          13.29
+        ]
+      },
+      "properties": {
+        "time": 1577996787838,
+        "mag": 2.5,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0085",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.191,
+          0.33,
+          4.38
+        ]
+      },
+      "properties": {
+        "time": 1578000157057,
+        "mag": 2.9,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0086",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.227,
+          0.319,
+          4.82
+        ]
+      },
+      "properties": {
+        "time": 1578024211884,
+        "mag": 3.0,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0087",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.156,
+          -0.343,
+          12.7
+        ]
+      },
+      "properties": {
+        "time": 1578026119073,
+        "mag": 2.8,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0088",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.006,
+          0.335,
+          4.98
+        ]
+      },
+      "properties": {
+        "time": 1578032906472,
+        "mag": 3.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0089",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.104,
+          -0.159,
+          4.73
+        ]
+      },
+      "properties": {
+        "time": 1578033016102,
+        "mag": 3.2,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0090",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.233,
+          0.005,
+          10.89
+        ]
+      },
+      "properties": {
+        "time": 1578033557376,
+        "mag": 4.4,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0091",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.396,
+          0.366,
+          4.96
+        ]
+      },
+      "properties": {
+        "time": 1578034430066,
+        "mag": 3.4,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0092",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.13,
+          -0.157,
+          13.18
+        ]
+      },
+      "properties": {
+        "time": 1578057172912,
+        "mag": 2.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0093",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.38,
+          0.223,
+          6.46
+        ]
+      },
+      "properties": {
+        "time": 1578065735832,
+        "mag": 2.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0094",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.029,
+          0.074,
+          18.79
+        ]
+      },
+      "properties": {
+        "time": 1578080506334,
+        "mag": 3.3,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0095",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.293,
+          -0.315,
+          12.92
+        ]
+      },
+      "properties": {
+        "time": 1578093566473,
+        "mag": 3.3,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0096",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.279,
+          -0.116,
+          17.97
+        ]
+      },
+      "properties": {
+        "time": 1578096060147,
+        "mag": 2.9,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0097",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.201,
+          -0.261,
+          8.88
+        ]
+      },
+      "properties": {
+        "time": 1578118791256,
+        "mag": 2.9,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0098",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.033,
+          -0.118,
+          15.44
+        ]
+      },
+      "properties": {
+        "time": 1578129682068,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0099",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.191,
+          -0.137,
+          14.52
+        ]
+      },
+      "properties": {
+        "time": 1578130228898,
+        "mag": 3.2,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0100",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.015,
+          -0.163,
+          9.1
+        ]
+      },
+      "properties": {
+        "time": 1578167237982,
+        "mag": 3.1,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0101",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.355,
+          0.248,
+          5.22
+        ]
+      },
+      "properties": {
+        "time": 1578170427071,
+        "mag": 5.0,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0102",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.13,
+          0.347,
+          7.12
+        ]
+      },
+      "properties": {
+        "time": 1578176973653,
+        "mag": 3.2,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0103",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.257,
+          0.162,
+          14.73
+        ]
+      },
+      "properties": {
+        "time": 1578204643688,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0104",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.179,
+          -0.207,
+          9.63
+        ]
+      },
+      "properties": {
+        "time": 1578206612977,
+        "mag": 3.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0105",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.339,
+          -0.344,
+          15.12
+        ]
+      },
+      "properties": {
+        "time": 1578235213452,
+        "mag": 2.9,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0106",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.117,
+          0.338,
+          14.8
+        ]
+      },
+      "properties": {
+        "time": 1578265357242,
+        "mag": 2.9,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0107",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.351,
+          0.26,
+          12.51
+        ]
+      },
+      "properties": {
+        "time": 1578276529966,
+        "mag": 3.2,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0108",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.145,
+          -0.269,
+          4.49
+        ]
+      },
+      "properties": {
+        "time": 1578278366497,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0109",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.336,
+          0.205,
+          9.31
+        ]
+      },
+      "properties": {
+        "time": 1578293465240,
+        "mag": 2.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0110",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.238,
+          -0.135,
+          6.07
+        ]
+      },
+      "properties": {
+        "time": 1578303682641,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0111",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.103,
+          0.095,
+          12.77
+        ]
+      },
+      "properties": {
+        "time": 1578323544097,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0112",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.244,
+          -0.077,
+          15.99
+        ]
+      },
+      "properties": {
+        "time": 1578362603056,
+        "mag": 2.9,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0113",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.074,
+          -0.024,
+          13.62
+        ]
+      },
+      "properties": {
+        "time": 1578380631847,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0114",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.074,
+          0.145,
+          10.63
+        ]
+      },
+      "properties": {
+        "time": 1578387974184,
+        "mag": 3.5,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0115",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.181,
+          -0.151,
+          15.29
+        ]
+      },
+      "properties": {
+        "time": 1578396610543,
+        "mag": 2.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0116",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.098,
+          -0.008,
+          13.36
+        ]
+      },
+      "properties": {
+        "time": 1578398040881,
+        "mag": 2.5,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0117",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.222,
+          -0.291,
+          10.84
+        ]
+      },
+      "properties": {
+        "time": 1578398416470,
+        "mag": 3.8,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0118",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.388,
+          0.142,
+          17.98
+        ]
+      },
+      "properties": {
+        "time": 1578406185004,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0119",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.115,
+          0.197,
+          6.55
+        ]
+      },
+      "properties": {
+        "time": 1578411974816,
+        "mag": 2.9,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0120",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.334,
+          0.017,
+          13.43
+        ]
+      },
+      "properties": {
+        "time": 1578413073326,
+        "mag": 2.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0121",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.037,
+          0.316,
+          11.27
+        ]
+      },
+      "properties": {
+        "time": 1578496181939,
+        "mag": 2.8,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0122",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.299,
+          0.3,
+          19.49
+        ]
+      },
+      "properties": {
+        "time": 1578513068896,
+        "mag": 3.3,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0123",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.01,
+          0.17,
+          4.89
+        ]
+      },
+      "properties": {
+        "time": 1578518301627,
+        "mag": 2.5,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0124",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.111,
+          0.367,
+          16.15
+        ]
+      },
+      "properties": {
+        "time": 1578536317547,
+        "mag": 3.5,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0125",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.286,
+          -0.053,
+          8.57
+        ]
+      },
+      "properties": {
+        "time": 1578549786997,
+        "mag": 2.5,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0126",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.223,
+          -0.161,
+          17.88
+        ]
+      },
+      "properties": {
+        "time": 1578597413487,
+        "mag": 3.0,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0127",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.281,
+          -0.324,
+          17.29
+        ]
+      },
+      "properties": {
+        "time": 1578608228654,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0128",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.033,
+          -0.252,
+          11.56
+        ]
+      },
+      "properties": {
+        "time": 1578643438135,
+        "mag": 5.5,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0129",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.177,
+          -0.296,
+          14.69
+        ]
+      },
+      "properties": {
+        "time": 1578688034430,
+        "mag": 3.1,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0130",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.313,
+          -0.084,
+          14.45
+        ]
+      },
+      "properties": {
+        "time": 1578712960922,
+        "mag": 2.5,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0131",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.12,
+          0.118,
+          7.93
+        ]
+      },
+      "properties": {
+        "time": 1578786661623,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0132",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.119,
+          -0.347,
+          10.42
+        ]
+      },
+      "properties": {
+        "time": 1578791391755,
+        "mag": 3.0,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0133",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.307,
+          -0.319,
+          14.96
+        ]
+      },
+      "properties": {
+        "time": 1578839527336,
+        "mag": 3.2,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0134",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.08,
+          0.319,
+          15.87
+        ]
+      },
+      "properties": {
+        "time": 1578857566617,
+        "mag": 3.2,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0135",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.078,
+          0.103,
+          10.58
+        ]
+      },
+      "properties": {
+        "time": 1578988568914,
+        "mag": 3.0,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0136",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.315,
+          0.045,
+          16.69
+        ]
+      },
+      "properties": {
+        "time": 1578992164931,
+        "mag": 2.6,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "synthetic-0137",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.203,
+          0.083,
+          6.03
+        ]
+      },
+      "properties": {
+        "time": 1579026037282,
+        "mag": 2.7,
+        "magType": "synthetic",
+        "type": "earthquake",
+        "place": "Fictional demonstration region"
+      }
+    }
+  ]
+}
